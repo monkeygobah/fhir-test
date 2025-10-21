@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "kid": "georgie_test_key",
+      "alg": "RS384",
+      "n": "jQePVpMNuOtNxJ97Bnf8nz09N1xHHoBeADG1hxg4E5kqzmv5wBVPC3vXDqpQzsf25ID5w12acCdEHjHhFPziYmbaAoERIPjA-5OeimrVhSTaOred1180JhYC1t6BP0fpB0fP7U8_3BswTgq8R_O5Vc6LdWXTJ8I0sJKfLk_F4RJSjEfH_mPmCkXj54ues89QzTZ-d6UIFvE4eUVIDiJ5wSryjpyGZ_Om6U3o3RhI05JPdmd2zBt0SvI90CCe3n9AVYMzFXPdpBoFns8R0Bzp93Qy-Ya59H74ir7PEWd1RYghenkXjgtW7BFr-1yv9l3tyPIA9rCYGUNHsCnc9sZm9w",
+      "e": "AQAB"
+    }
+  ]
+}
